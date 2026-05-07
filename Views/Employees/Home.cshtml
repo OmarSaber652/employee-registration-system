@@ -1,0 +1,52 @@
+﻿@using WebApplication1.ViewModel
+@model EmployeeViewModel;
+<a href="/Employees/AddForm"> <button class="btn-outline-primary">Add</button></a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Name</th>
+            <th scope="col">Age</th>
+            <th scope="col">Salary</th>
+            <th scope="col">Department</th>
+            <th scope="col">Action</th>
+
+        </tr>
+    </thead>
+    @{
+        <tbody>
+            @foreach (Employee item in Model.Employees)
+            {
+                var department = Model.Departments.FirstOrDefault(d => d.Id == @item.DepartmentId);
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.Name</td>
+                    <td>@item.Age</td>
+                    <td>@item.Salary</td>
+                    <td>@department.Name</td>
+                    <td>
+                        <a href="Delete/@item.Id"><button class="btn-outline-danger">Delete</button></a>
+                        <a href="Update/@item.Id"><button class="btn-outline-info">Update</button></a>
+                        <a href="Show/@item.Id"><button class="btn-outline-success">Show</button></a>
+                    </td>
+
+                </tr>
+            }
+
+            <tr>
+                @* <th scope="row">2</th>
+            <td>Jacob</td>
+            <td>Thornton</td>
+            <td>fat</td> *@
+            </tr>
+            <tr>
+                @* <th scope="row">3</th>
+            <td>John</td>
+            <td>Doe</td>
+            <td>social</td> *@
+            </tr>
+        </tbody>
+    }
+
+</table>

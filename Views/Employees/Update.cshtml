@@ -1,0 +1,25 @@
+﻿@{
+    <form asp-controller="Employees" asp-action="UpdateActually">
+        <div class="mb-3">
+            <label class="form-label">Id</label>
+            <input value="@Model.Id" name="Id" type="number" class="form-control" readonly>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input value="@Model.Name" name="Name" type="text" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Salary</label>
+            <input value="@Model.Salary" name="Salary" type="number" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Age</label>
+            <input value="@Model.Age" name="Age" type="number" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">DepartmentId</label>
+            <input value="@Model.DepartmentId" name="DepartmentId" type="number" class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary">Update</button>
+    </form>
+}

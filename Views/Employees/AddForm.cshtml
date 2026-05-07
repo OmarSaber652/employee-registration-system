@@ -1,0 +1,36 @@
+﻿@model Employee
+@{
+    <form asp-controller="Employees" asp-action="InsertActualy">
+        <div asp-validation-summary="All">
+        </div>
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label"></label>
+            <!--<input name="Name" type="text" class="form-control">-->
+            <input asp-for="Name" class="form-control">
+            <span class="text-danger" asp-validation-for="Name"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Age" class="form-label"></label>
+            <input asp-for="Age" class="form-control">
+            <span class="text-danger" asp-validation-for="Age"></span>
+
+        </div>
+        <div class="mb-3">
+            <label asp-for="Salary" class="form-label"></label>
+            <input asp-for="Salary" class="form-control">
+            <span class="text-danger" asp-validation-for="Salary"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Department" class="form-label"></label>
+            <select name="DepartmentId" class="form-control">
+                @foreach (Department item in ViewBag.departments)
+                {
+                    <option value="@item.Id">@item.Name</option>
+                }
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+}
