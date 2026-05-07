@@ -27,8 +27,7 @@ namespace WebApplication1.Repository
 
         public Employee GetById(int id)
         {
-            //Employee employee = employeeDepartmentDC.Employees.FirstOrDefault(s => s.Id == id);
-            Employee employee = GetById(id);
+            Employee employee = employeeDepartmentDC.Employees.FirstOrDefault(s => s.Id == id);
             return employee;
         }
 
@@ -48,10 +47,10 @@ namespace WebApplication1.Repository
         {
             //Employee employee1 = employeeDepartmentDC.Employees.FirstOrDefault(s => s.Id == employee.Id);
             Employee employee1 = GetById(employee.Id);
-            employee.Name = employee1.Name;
-            employee.Salary = employee1.Salary;
-            employee.Age = employee1.Age;
-            employee.DepartmentId = employee1.DepartmentId;
+            employee1.Name = employee.Name;
+            employee1.Salary = employee.Salary;
+            employee1.Age = employee.Age;
+            employee1.DepartmentId = employee.DepartmentId;
             employeeDepartmentDC.SaveChanges();
         }
     }

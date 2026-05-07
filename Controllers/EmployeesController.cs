@@ -72,7 +72,7 @@ namespace WebApplication1.Controllers
             catch(Exception ex)
             {
                 ModelState.AddModelError("", ex.Message.ToString());
-                return RedirectToAction("AddForm");
+                return View("AddForm", employee);
             }
 
 
@@ -100,6 +100,7 @@ namespace WebApplication1.Controllers
         {
             //Employee employee = employeeData.Employees.FirstOrDefault(s => s.Id == id);
             Employee employee = employeeRepository.GetById(id);
+
             return View("Update", employee);
         }
 
@@ -121,13 +122,16 @@ namespace WebApplication1.Controllers
                     employeeRepository.Update(employee);
                     return RedirectToAction("GetView");
                 }
+                else
+                {
+                    return View("Update", employee);
+                }
 
-                return RedirectToAction("Update");
             }
             catch (Exception ex)
             {
                 ModelState.AddModelError("", ex.Message.ToString());
-                return RedirectToAction("Update");
+                return View("Update", employee);
             }
         }
     }

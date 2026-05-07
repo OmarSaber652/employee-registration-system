@@ -7,12 +7,16 @@
       "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\addform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\addform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,12 +27,12 @@
       "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:irepository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\viewmodel\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:viewmodel\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +50,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "AddForm.cshtml",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\AddForm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\AddForm.cshtml",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\AddForm.cshtml",
+              "RelativeToolTip": "Views\\Employees\\AddForm.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T22:44:50.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Update.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Update.cshtml",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Update.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T21:34:06.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "IDepartmentRepository.cs",
               "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\IRepository\\IDepartmentRepository.cs",
               "RelativeDocumentMoniker": "IRepository\\IDepartmentRepository.cs",
@@ -58,61 +86,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T10:44:39.944Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Home.cshtml",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Home.cshtml",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Home.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T13:37:00.734Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "EmployeeViewModel.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\ViewModel\\EmployeeViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModel\\EmployeeViewModel.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\ViewModel\\EmployeeViewModel.cs",
-              "RelativeToolTip": "ViewModel\\EmployeeViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T12:59:17.729Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DepartmentRepository.cs",
               "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Repository\\DepartmentRepository.cs",
               "RelativeDocumentMoniker": "Repository\\DepartmentRepository.cs",
               "ToolTip": "E:\\programming\\C#\\WebApplication1\\Repository\\DepartmentRepository.cs",
               "RelativeToolTip": "Repository\\DepartmentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T12:46:17.031Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "EmployeeRepository.cs",
               "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Repository\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "Repository\\EmployeeRepository.cs",
               "ToolTip": "E:\\programming\\C#\\WebApplication1\\Repository\\EmployeeRepository.cs",
               "RelativeToolTip": "Repository\\EmployeeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDEAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T11:49:49.595Z"
             },
@@ -124,10 +116,34 @@
               "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
               "ToolTip": "E:\\programming\\C#\\WebApplication1\\Controllers\\EmployeesController.cs",
               "RelativeToolTip": "Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwAwAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwHYAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T00:14:58.348Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Home.cshtml",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Home.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T13:37:00.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:44:39.944Z"
             }
           ]
         }
