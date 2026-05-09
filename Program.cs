@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 using WebApplication1.IRepository;
 using WebApplication1.Models;
 using WebApplication1.Repository;
@@ -14,7 +15,9 @@ namespace WebApplication1
             builder.Services.AddControllersWithViews();
             builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
             builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
-            builder.Services.AddDbContext<EmployeeDepartmentDC>();
+            builder.Services.AddDbContext<EmployeeDepartmentDC>(
+                config => config.UseSqlServer(builder.Configuration.GetConnectionString("con"))
+                );
 
 
             var app = builder.Build();

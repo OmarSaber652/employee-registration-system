@@ -11,7 +11,7 @@ namespace WebApplication1.Models
         [MaxLength(20)]
         [MinLength(3)]
         [Required]
-        [Unique]
+        //[Unique]
         public string Name { get; set; }
         //[RegularExpression("(+201|01|00201)[0125][0-9]{8}")]
         //public string Phone { get; set; }

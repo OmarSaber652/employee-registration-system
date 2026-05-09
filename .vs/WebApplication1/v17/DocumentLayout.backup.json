@@ -3,36 +3,48 @@
   "WorkspaceRootPath": "E:\\programming\\C#\\WebApplication1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\validation\\uniqueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:validation\\uniqueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\models\\employeedepartmentdc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:models\\employeedepartmentdc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\migrations\\20260509010442_v3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:migrations\\20260509010442_v3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\addform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\addform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\filters\\after\u0026duringfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:filters\\after\u0026duringfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\irepository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:irepository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\views\\employees\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:views\\employees\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\filters\\beforefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:filters\\beforefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|e:\\programming\\c#\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{854604DD-3215-4AC6-B73E-BF5C8EF88A11}|WebApplication1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,114 +54,154 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260509010442_v3.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Migrations\\20260509010442_v3.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260509010442_v3.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Migrations\\20260509010442_v3.cs",
+              "RelativeToolTip": "Migrations\\20260509010442_v3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T01:04:43.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T00:54:21.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDepartmentDC.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Models\\EmployeeDepartmentDC.cs",
+              "RelativeDocumentMoniker": "Models\\EmployeeDepartmentDC.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Models\\EmployeeDepartmentDC.cs",
+              "RelativeToolTip": "Models\\EmployeeDepartmentDC.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:22:02.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UniqueAttribute.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Validation\\UniqueAttribute.cs",
+              "RelativeDocumentMoniker": "Validation\\UniqueAttribute.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Validation\\UniqueAttribute.cs",
+              "RelativeToolTip": "Validation\\UniqueAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:28:50.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Models\\Employee.cs*",
+              "RelativeToolTip": "Models\\Employee.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:29:14.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAzwBQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:56:08.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "After\u0026DuringFilter.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Filters\\After\u0026DuringFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\After\u0026DuringFilter.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Filters\\After\u0026DuringFilter.cs",
+              "RelativeToolTip": "Filters\\After\u0026DuringFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:27:33.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebApplication1",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\WebApplication1.csproj",
+              "RelativeDocumentMoniker": "WebApplication1.csproj",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\WebApplication1.csproj",
+              "RelativeToolTip": "WebApplication1.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T18:15:12.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BeforeFilter.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Filters\\BeforeFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\BeforeFilter.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Filters\\BeforeFilter.cs",
+              "RelativeToolTip": "Filters\\BeforeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:26:26.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:23:33.235Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AddForm.cshtml",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\AddForm.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\AddForm.cshtml",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\AddForm.cshtml",
-              "RelativeToolTip": "Views\\Employees\\AddForm.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-07T22:44:50.18Z",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\programming\\C#\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T12:21:56.364Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Update.cshtml",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Update.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Update.cshtml",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Update.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Update.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-07T21:34:06.907Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IDepartmentRepository.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\IRepository\\IDepartmentRepository.cs",
-              "RelativeDocumentMoniker": "IRepository\\IDepartmentRepository.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\IRepository\\IDepartmentRepository.cs",
-              "RelativeToolTip": "IRepository\\IDepartmentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T11:07:35.802Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DepartmentRepository.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Repository\\DepartmentRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\DepartmentRepository.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Repository\\DepartmentRepository.cs",
-              "RelativeToolTip": "Repository\\DepartmentRepository.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAgwBMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T12:46:17.031Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Repository\\EmployeeRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\EmployeeRepository.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Repository\\EmployeeRepository.cs",
-              "RelativeToolTip": "Repository\\EmployeeRepository.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowDEAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T11:49:49.595Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EmployeesController.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Controllers\\EmployeesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Controllers\\EmployeesController.cs",
-              "RelativeToolTip": "Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAAG4AAAAAAAAAAAAqwHYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-31T00:14:58.348Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Home.cshtml",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Home.cshtml",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Views\\Employees\\Home.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Home.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T13:37:00.734Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\programming\\C#\\WebApplication1\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\programming\\C#\\WebApplication1\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T10:44:39.944Z"
             }
           ]
         }

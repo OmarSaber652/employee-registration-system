@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v8.0": {
       "WebApplication1/1.0.0": {
         "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.26",
           "Microsoft.EntityFrameworkCore.SqlServer": "8.0.25",
           "Microsoft.EntityFrameworkCore.Tools": "8.0.25"
         },
@@ -55,6 +56,37 @@
           "lib/net6.0/Humanizer.dll": {
             "assemblyVersion": "2.14.0.0",
             "fileVersion": "2.14.1.48190"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.Internal/8.0.26": {
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.Internal.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2626.16911"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.26": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.Internal": "8.0.26"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2626.16911"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.26": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Relational": "8.0.26",
+          "Microsoft.Extensions.Identity.Stores": "8.0.26"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll": {
+            "assemblyVersion": "8.0.26.0",
+            "fileVersion": "8.0.2626.16911"
           }
         }
       },
@@ -349,34 +381,34 @@
           }
         }
       },
-      "Microsoft.EntityFrameworkCore/8.0.25": {
+      "Microsoft.EntityFrameworkCore/8.0.26": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Abstractions": "8.0.25",
-          "Microsoft.EntityFrameworkCore.Analyzers": "8.0.25",
+          "Microsoft.EntityFrameworkCore.Abstractions": "8.0.26",
+          "Microsoft.EntityFrameworkCore.Analyzers": "8.0.26",
           "Microsoft.Extensions.Caching.Memory": "8.0.1",
           "Microsoft.Extensions.Logging": "8.0.1"
         },
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.dll": {
-            "assemblyVersion": "8.0.25.0",
-            "fileVersion": "8.0.2526.11206"
+            "assemblyVersion": "8.0.26.0",
+            "fileVersion": "8.0.2626.16905"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Abstractions/8.0.25": {
+      "Microsoft.EntityFrameworkCore.Abstractions/8.0.26": {
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
-            "assemblyVersion": "8.0.25.0",
-            "fileVersion": "8.0.2526.11206"
+            "assemblyVersion": "8.0.26.0",
+            "fileVersion": "8.0.2626.16905"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Analyzers/8.0.25": {},
+      "Microsoft.EntityFrameworkCore.Analyzers/8.0.26": {},
       "Microsoft.EntityFrameworkCore.Design/8.0.25": {
         "dependencies": {
           "Humanizer.Core": "2.14.1",
           "Microsoft.CodeAnalysis.CSharp.Workspaces": "4.5.0",
-          "Microsoft.EntityFrameworkCore.Relational": "8.0.25",
+          "Microsoft.EntityFrameworkCore.Relational": "8.0.26",
           "Microsoft.Extensions.DependencyModel": "8.0.2",
           "Mono.TextTemplating": "2.2.1"
         },
@@ -387,22 +419,22 @@
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Relational/8.0.25": {
+      "Microsoft.EntityFrameworkCore.Relational/8.0.26": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "8.0.25",
+          "Microsoft.EntityFrameworkCore": "8.0.26",
           "Microsoft.Extensions.Configuration.Abstractions": "8.0.0"
         },
         "runtime": {
           "lib/net8.0/Microsoft.EntityFrameworkCore.Relational.dll": {
-            "assemblyVersion": "8.0.25.0",
-            "fileVersion": "8.0.2526.11206"
+            "assemblyVersion": "8.0.26.0",
+            "fileVersion": "8.0.2626.16905"
           }
         }
       },
       "Microsoft.EntityFrameworkCore.SqlServer/8.0.25": {
         "dependencies": {
           "Microsoft.Data.SqlClient": "5.1.7",
-          "Microsoft.EntityFrameworkCore.Relational": "8.0.25",
+          "Microsoft.EntityFrameworkCore.Relational": "8.0.26",
           "System.Formats.Asn1": "8.0.2"
         },
         "runtime": {
@@ -466,6 +498,32 @@
           "lib/net8.0/Microsoft.Extensions.DependencyModel.dll": {
             "assemblyVersion": "8.0.0.2",
             "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Core/8.0.26": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.KeyDerivation": "8.0.26",
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "Microsoft.Extensions.Options": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Identity.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2626.16911"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Stores/8.0.26": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "8.0.0",
+          "Microsoft.Extensions.Identity.Core": "8.0.26",
+          "Microsoft.Extensions.Logging": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Identity.Stores.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2626.16911"
           }
         }
       },
@@ -922,6 +980,27 @@
       "path": "humanizer.core/2.14.1",
       "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
     },
+    "Microsoft.AspNetCore.Cryptography.Internal/8.0.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v2y+Rk86RjlKEB7UG53Y538p0W9jItF0GS+cixl5x3UXEZ08P/Jja35G2CQLKkOgc9WIQSArw9gXmkGxHnDdWA==",
+      "path": "microsoft.aspnetcore.cryptography.internal/8.0.26",
+      "hashPath": "microsoft.aspnetcore.cryptography.internal.8.0.26.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TaK5LqMJRZTJPMqO6nWDSdMibrRzf7csP43qTgI8WpPuxhZX+uKIyHiUlXWfcqhQo5iNfDu2AGbOnnW/5mQE+g==",
+      "path": "microsoft.aspnetcore.cryptography.keyderivation/8.0.26",
+      "hashPath": "microsoft.aspnetcore.cryptography.keyderivation.8.0.26.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Bd6GaMcAMfiv9Ya+7ll4x4xomFTTdTgLBZ8zbHuSbjc5ZDjqzDvlBLzQvsb2mbiYbV/kxYidqE7/Ep+I8IXqqA==",
+      "path": "microsoft.aspnetcore.identity.entityframeworkcore/8.0.26",
+      "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.8.0.26.nupkg.sha512"
+    },
     "Microsoft.Bcl.AsyncInterfaces/6.0.0": {
       "type": "package",
       "serviceable": true,
@@ -985,26 +1064,26 @@
       "path": "microsoft.data.sqlclient.sni.runtime/5.1.2",
       "hashPath": "microsoft.data.sqlclient.sni.runtime.5.1.2.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore/8.0.25": {
+    "Microsoft.EntityFrameworkCore/8.0.26": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1seNis+YnJwiQpwzBCQVWTlyfnlfwotQUkCC0MINwS6yt5Gco4XZ/xOz1fB5uwAWjO/TrDzL/sIMk2hXPxeHbg==",
-      "path": "microsoft.entityframeworkcore/8.0.25",
-      "hashPath": "microsoft.entityframeworkcore.8.0.25.nupkg.sha512"
+      "sha512": "sha512-lOBe7qWbtS4UBPZCDjwbDqDgJFgnPHA5duKEae0RrW67q3EyX3mnE3vPdJ3pFWtTFPcCX0V/7wFX/xE4SkJ2og==",
+      "path": "microsoft.entityframeworkcore/8.0.26",
+      "hashPath": "microsoft.entityframeworkcore.8.0.26.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Abstractions/8.0.25": {
+    "Microsoft.EntityFrameworkCore.Abstractions/8.0.26": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-YGJD4/P34LsQetSH5R0J58nAWSFGn7BE11zThfCkILTW8wy+9/kwqM2P0ciHhuzlPzwApputDfQ5u35+fH6BGQ==",
-      "path": "microsoft.entityframeworkcore.abstractions/8.0.25",
-      "hashPath": "microsoft.entityframeworkcore.abstractions.8.0.25.nupkg.sha512"
+      "sha512": "sha512-UVXlDz6os+VLpCjEcCjxexXyrxlq7vM3OD2KnyQlnzM9Q8WCsKNI+1PJiR2B6Em+yDCROSHy1jPNXaqxrzrCPQ==",
+      "path": "microsoft.entityframeworkcore.abstractions/8.0.26",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.8.0.26.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Analyzers/8.0.25": {
+    "Microsoft.EntityFrameworkCore.Analyzers/8.0.26": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jHtsaYPDBoNsIA085ZbqrZGidG+rnoZGJ/0JTL6QHR0XV4JLnLoJgPao7zVsqhEVJUnS7JOfVClr0UThAxoiuQ==",
-      "path": "microsoft.entityframeworkcore.analyzers/8.0.25",
-      "hashPath": "microsoft.entityframeworkcore.analyzers.8.0.25.nupkg.sha512"
+      "sha512": "sha512-uKIwY5fy7Xk3BrWMxryYyzQuzQxmhQADjZqXanXa27vE3vll8QHcUZuI1J1vyPu0bzyBITGdw9nJKDCsJmIHjg==",
+      "path": "microsoft.entityframeworkcore.analyzers/8.0.26",
+      "hashPath": "microsoft.entityframeworkcore.analyzers.8.0.26.nupkg.sha512"
     },
     "Microsoft.EntityFrameworkCore.Design/8.0.25": {
       "type": "package",
@@ -1013,12 +1092,12 @@
       "path": "microsoft.entityframeworkcore.design/8.0.25",
       "hashPath": "microsoft.entityframeworkcore.design.8.0.25.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Relational/8.0.25": {
+    "Microsoft.EntityFrameworkCore.Relational/8.0.26": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/6S+I5PvmlzDeLMCXZGCXmnUNiJdLyucUrnwkItNhNRZB8ftVYXdyM0omNwm3UDvRSQVMnb3e5s7+YusLvvYeg==",
-      "path": "microsoft.entityframeworkcore.relational/8.0.25",
-      "hashPath": "microsoft.entityframeworkcore.relational.8.0.25.nupkg.sha512"
+      "sha512": "sha512-u9+JYECGPFyEtfsym+e8inVb9e0vnp+Nn80aTOmUj/AxdJ7GqM9lvO/CSgDs7BtDtMFwjK+r8h977zsXbSzT+Q==",
+      "path": "microsoft.entityframeworkcore.relational/8.0.26",
+      "hashPath": "microsoft.entityframeworkcore.relational.8.0.26.nupkg.sha512"
     },
     "Microsoft.EntityFrameworkCore.SqlServer/8.0.25": {
       "type": "package",
@@ -1075,6 +1154,20 @@
       "sha512": "sha512-mUBDZZRgZrSyFOsJ2qJJ9fXfqd/kXJwf3AiDoqLD9m6TjY5OO/vLNOb9fb4juC0487eq4hcGN/M2Rh/CKS7QYw==",
       "path": "microsoft.extensions.dependencymodel/8.0.2",
       "hashPath": "microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Core/8.0.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rVbkLeiyurniliMYXYpeTp1KiJuF1VEPBL0/fNWA7YqRADcMI7qxaKgl1RHh1N5sHL/aA7dwMWhiYD+e7bIXGw==",
+      "path": "microsoft.extensions.identity.core/8.0.26",
+      "hashPath": "microsoft.extensions.identity.core.8.0.26.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Stores/8.0.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-J4WeYSmQ5I5NrHpC/qnaCjRz0sLDMpJ4wU77whsh28BZ3mIM9qItTLKDY7ORCteEGxA2E80t3w7MizSvKJ04MA==",
+      "path": "microsoft.extensions.identity.stores/8.0.26",
+      "hashPath": "microsoft.extensions.identity.stores.8.0.26.nupkg.sha512"
     },
     "Microsoft.Extensions.Logging/8.0.1": {
       "type": "package",

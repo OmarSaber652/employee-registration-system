@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using WebApplication1.IRepository;
 using WebApplication1.Models;
 using WebApplication1.Repository;
@@ -17,7 +18,8 @@ namespace WebApplication1.Controllers
             departmentRepository = _departmentRepository;
         }
 
-
+        //[Authorize]
+        //[ResponseCache(Duration = , Location =)]
         public ViewResult GetView()
         {
             ////ViewResult result = new ViewResult();

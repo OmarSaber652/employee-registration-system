@@ -1,9 +1,19 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 
 namespace WebApplication1.Models
 {
-    public class EmployeeDepartmentDC:DbContext
+    public class EmployeeDepartmentDC: IdentityDbContext<ApplicationUser, IdentityRole<int>, int>
     {
+        public EmployeeDepartmentDC(DbContextOptions options) : base(options)
+        {
+        }
+
+        protected EmployeeDepartmentDC()
+        {
+        }
+
         public virtual DbSet<Employee> Employees { get; set; }
         public virtual DbSet<Department> Departments { get; set; }
 

@@ -6,10 +6,10 @@ namespace WebApplication1.Validation
     public class UniqueAttribute : ValidationAttribute
     {
         EmployeeDepartmentDC employeeDepartmentDC;
-        public UniqueAttribute()
-        {
-            employeeDepartmentDC = new EmployeeDepartmentDC();
-        }
+        //public UniqueAttribute()
+        //{
+        //    employeeDepartmentDC = new EmployeeDepartmentDC();
+        //}
         protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
         {
             string val = value.ToString();
