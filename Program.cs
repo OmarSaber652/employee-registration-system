@@ -1,3 +1,5 @@
+using Microsoft.AspNetCore.Identity;
+using Microsoft.CodeAnalysis.Options;
 using Microsoft.EntityFrameworkCore;
 using WebApplication1.IRepository;
 using WebApplication1.Models;
@@ -18,6 +20,16 @@ namespace WebApplication1
             builder.Services.AddDbContext<EmployeeDepartmentDC>(
                 config => config.UseSqlServer(builder.Configuration.GetConnectionString("con"))
                 );
+            builder.Services.AddIdentity<ApplicationUser, IdentityRole<int>>(
+                option =>
+                {
+                    option.Password.RequiredLength = 4;
+                    option.Password.RequireDigit = false;
+                    option.Password.RequireUppercase = false;
+                    option.Password.RequireLowercase = false;
+                    option.Password.RequireNonAlphanumeric = false;
+                }
+                ).AddEntityFrameworkStores<EmployeeDepartmentDC>();
 
 
             var app = builder.Build();
@@ -34,7 +46,7 @@ namespace WebApplication1
             app.UseStaticFiles();
 
             app.UseRouting();
-
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapControllerRoute(

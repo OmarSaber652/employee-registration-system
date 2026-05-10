@@ -4,5 +4,6 @@ namespace WebApplication1.Models
 {
     public class ApplicationUser: IdentityUser<int>
     {
+        public string UserAddress { get; set; }
     }
 }
